@@ -11,6 +11,8 @@ as one network instead of separate cases.
 Note: this is a prototype trained on synthetic data. Scores and links are leads for an
 officer to check, not decisions.
 
+Demo video (3 min, Swagger UI, synthetic complaints): [docs/demo.mp4](docs/demo.mp4)
+
 ## Example
 
 | # | Area | Complaint |
